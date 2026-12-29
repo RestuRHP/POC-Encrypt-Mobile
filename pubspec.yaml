@@ -1,0 +1,12 @@
+name: poc_encrypt
+description: POC encryption payload for backend (AES-256-GCM + RSA-OAEP)
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  encrypt: ^5.0.3
+  cryptography: ^2.7.0
+  pointycastle: ^3.9.1
+  http: ^1.2.1
